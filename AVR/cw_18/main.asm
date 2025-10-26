@@ -1,0 +1,12 @@
+LDI R20, 50
+
+LOOP0: DEC R20
+       LDI R24, $31
+       LDI R25, $F8
+
+LOOP1: ADIW R25:R24, 1
+       BRCC LOOP1
+       TST R20
+       BRNE LOOP0
+
+END: RJMP END

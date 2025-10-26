@@ -1,0 +1,14 @@
+LDI R22, 200
+LOOP0: DEC R22
+       LDI R20, 40
+LOOP1: DEC R20
+       LDI R21, 49
+LOOP2: DEC R21
+       NOP
+       BRNE LOOP2
+       TST R20
+       BRNE LOOP1
+       TST R22
+       BRNE LOOP0
+
+END: RJMP END

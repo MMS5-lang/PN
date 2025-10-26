@@ -1,0 +1,31 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.7</VERSION>
+ <DEVICE>"ATtiny2313"</DEVICE>
+ <WORKING_DIR>C:\Users\milos\Desktop\MTM21\PN\AVR\cw_27\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATtiny_DFP\1.3.229\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\milos\Desktop\MTM21\PN\AVR\cw_27\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATtiny_DFP\1.3.229\avrasm\inc\tn2313def.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\milos\Desktop\MTM21\PN\AVR\cw_27\Debug\cw_27.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>cw_27.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>cw_27.map</FILE>
+  <FILE>cw_27.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <MainLoop><FILE>C:\Users\milos\Desktop\MTM21\PN\AVR\cw_27\main.asm</FILE><LINE>1</LINE></MainLoop>
+  <DelayInMs><FILE>C:\Users\milos\Desktop\MTM21\PN\AVR\cw_27\main.asm</FILE><LINE>6</LINE></DelayInMs>
+  <LOOP0><FILE>C:\Users\milos\Desktop\MTM21\PN\AVR\cw_27\main.asm</FILE><LINE>7</LINE></LOOP0>
+  <DelayOneMs><FILE>C:\Users\milos\Desktop\MTM21\PN\AVR\cw_27\main.asm</FILE><LINE>15</LINE></DelayOneMs>
+  <LOOP1><FILE>C:\Users\milos\Desktop\MTM21\PN\AVR\cw_27\main.asm</FILE><LINE>20</LINE></LOOP1>
+ </LABELS>
+</ASSEMBLER_INFO>
